@@ -1,4 +1,4 @@
-## Hi, I'm Kelly 👋
+## Hi, I'm Caicai 👋
 
 ![AI Agent Power User](https://img.shields.io/badge/AI_Agent_Power_User-7C3AED?style=flat-square)
 ![Designer](https://img.shields.io/badge/Designer-EC4899?style=flat-square)
